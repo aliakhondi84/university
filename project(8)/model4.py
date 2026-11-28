@@ -1,0 +1,16 @@
+import matplotlib.pyplot as plt
+import numpy as np
+t=np.arange(0.0,0.02,0.0001)
+s1=np.sin(2*np.pi*50*t+2*np.pi/3)
+s2=np.sin(2*np.pi*50*t-2*np.pi/3)
+s3=np.sin(2*np.pi*50*t)
+plt.plot(t,s1,'r',label='R')
+plt.plot(t,s2,'b',label='S')
+plt.plot(t,s3,'g',label='T')
+plt.xlabel('time (s)')
+plt.ylabel('Amplitube')
+plt.title('Three phase signal') 
+plt.legend()
+plt.grid(True)
+plt.savefig("test.png")
+plt.show()
